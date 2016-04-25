@@ -19,7 +19,8 @@ $resu = $client->GetPaymentForm(array(
 
 Generate stubs
 ```
-php wsdl2phpgenerator-2.5.5.phar -i http://localhost:48921?wsdl -o .\directkitxml
+php wsdl2phpgenerator-2.5.5.phar -i http://localhost:48921/Service.asmx?wsdl -o .\directkitxml -n Directkit
+php wsdl2phpgenerator-2.5.5.phar -i http://localhost:48920/Service.asmx?wsdl -o .\webkit -n Webkit
 ```
 Then use it
 ```php
