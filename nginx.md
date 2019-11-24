@@ -3,8 +3,8 @@
 ```
 mkdir ~/webserver
 cd ~/webserver
-ln -s /var/www/html/
-ln -s /var/log/nginx/ log-nginx
+ln -s /var/www/html
+ln -s /var/log/nginx log-nginx
 ln -s /etc/nginx/sites-available/default nginx-sites.conf
 ln -s /etc/nginx/nginx.conf nginx.conf
 ln -s /etc/php/7.3/cli/php.ini
